@@ -2,6 +2,8 @@
 
 **LearnMate AI** is a personalized learning-support web application aligned with **United Nations Sustainable Development Goal 4: Quality Education**.
 
+**Live application:** https://artinevase-sdg-final-project-learnmate-aiapp-v6oc6x.streamlit.app/
+
 The Streamlit application source code is in the [learnmate-ai/](./learnmate-ai/) directory.
 
 ## Run the application
