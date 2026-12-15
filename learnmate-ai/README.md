@@ -1,5 +1,7 @@
 # LearnMate AI — SDG 4: Quality Education
 
+**Live application:** https://artinevase-sdg-final-project-learnmate-aiapp-v6oc6x.streamlit.app/
+
 LearnMate AI is a Streamlit learning-support prototype with learner profiles, topic notes, guided tutoring, practice quizzes, answer feedback and progress analytics.
 
 ## Run locally
@@ -14,7 +16,7 @@ streamlit run app.py
 
 ## Deploy on Streamlit Community Cloud
 
-1. Create a new Streamlit app from this repository.
+1. Select repository `artinevase/SDG-final-project`.
 2. Select branch `main`.
 3. Set **Main file path** to `learnmate-ai/app.py`.
 4. Deploy.
